@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap Grid Playground</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background: #f9f9f9;
+      color: #333;
+    }
+    h2, h3 {
+      font-weight: 600;
+      color: #444;
+      margin-top: 2rem;
+    }
+    .section-title {
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+    .demo-box {
+      padding: 30px;
+      font-size: 18px;
+      font-weight: 600;
+      text-align: center;
+      border-radius: 12px;
+      margin: 8px 0;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .demo-box i {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+    /* Warna pastel aesthetic */
+    .color-1 { background: #a8dadc; }
+    .color-2 { background: #f6bd60; }
+    .color-3 { background: #f28482; }
+    .color-4 { background: #84a59d; }
+    .color-5 { background: #f7ede2; color:#333; }
+    .color-6 { background: #e5989b; }
+    .color-7 { background: #b5838d; }
+    .color-8 { background: #6d6875; }
+    .color-9 { background: #ffb4a2; }
+    .color-10 { background: #ffcdb2; }
+    .color-11 { background: #e9c46a; }
+    .color-12 { background: #90be6d; }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <h2 class="section-title">Bootstrap Grid Playground 🎨</h2>
+    <p class="text-center">Contoh layout grid Bootstrap dengan kotak berlabel + ikon aesthetic ✨</p>
+
+    <!-- Two Columns -->
+    <h3 class="section-title">2 Columns</h3>
+    <div class="row">
+      <div class="col"><div class="demo-box color-1"><i class="bi bi-house-door"></i> Column 1</div></div>
+      <div class="col"><div class="demo-box color-2"><i class="bi bi-star"></i> Column 2</div></div>
+    </div>
+
+    <!-- Three Columns -->
+    <h3 class="section-title">3 Columns</h3>
+    <div class="row">
+      <div class="col"><div class="demo-box color-3"><i class="bi bi-emoji-smile"></i> Column 1</div></div>
+      <div class="col"><div class="demo-box color-4"><i class="bi bi-heart-fill"></i> Column 2</div></div>
+      <div class="col"><div class="demo-box color-5">🌸 Column 3</div></div>
+    </div>
+
+    <!-- Auto Layout (1:2:1) -->
+    <h3 class="section-title">Auto Layout (1:2:1)</h3>
+    <div class="row">
+      <div class="col"><div class="demo-box color-6">📦 Column 1</div></div>
+      <div class="col-sm-6"><div class="demo-box color-7"><i class="bi bi-grid-3x3-gap-fill"></i> Column 2 (sm-6)</div></div>
+      <div class="col"><div class="demo-box color-8">⚡ Column 3</div></div>
+    </div>
+
+    <!-- Three Columns with Ratio -->
+    <h3 class="section-title">3 Columns (1:4:1)</h3>
+    <div class="row">
+      <div class="col-lg-2"><div class="demo-box color-9">🧩 Column 1 (lg-2)</div></div>
+      <div class="col-lg-8"><div class="demo-box color-10"><i class="bi bi-laptop"></i> Column 2 (lg-8)</div></div>
+      <div class="col-lg-2"><div class="demo-box color-11">🎯 Column 3 (lg-2)</div></div>
+    </div>
+
+    <!-- Uneven Three Columns -->
+    <h3 class="section-title">3 Columns (3:7:2)</h3>
+    <div class="row">
+      <div class="col-lg-3"><div class="demo-box color-12"><i class="bi bi-bell-fill"></i> Column 1 (lg-3)</div></div>
+      <div class="col-lg-7"><div class="demo-box color-1">🎵 Column 2 (lg-7)</div></div>
+      <div class="col-lg-2"><div class="demo-box color-2"><i class="bi bi-gear-fill"></i> Column 3 (lg-2)</div></div>
+    </div>
+
+    <!-- Large Device Grid -->
+    <h3 class="section-title">Grid for Large Devices (12 Boxes)</h3>
+    <div class="row">
+      <div class="col-xl-4"><div class="demo-box color-3">📦 Box 1</div></div>
+      <div class="col-xl-4"><div class="demo-box color-4"><i class="bi bi-cloud-sun"></i> Box 2</div></div>
+      <div class="col-xl-4"><div class="demo-box color-5">🌼 Box 3</div></div>
+      <div class="col-xl-4"><div class="demo-box color-6"><i class="bi bi-pen-fill"></i> Box 4</div></div>
+      <div class="col-xl-4"><div class="demo-box color-7">📚 Box 5</div></div>
+      <div class="col-xl-4"><div class="demo-box color-8"><i class="bi bi-camera-fill"></i> Box 6</div></div>
+      <div class="col-xl-4"><div class="demo-box color-9">🍩 Box 7</div></div>
+      <div class="col-xl-4"><div class="demo-box color-10"><i class="bi bi-basket2-fill"></i> Box 8</div></div>
+      <div class="col-xl-4"><div class="demo-box color-11">🎮 Box 9</div></div>
+      <div class="col-xl-4"><div class="demo-box color-12"><i class="bi bi-lightning-fill"></i> Box 10</div></div>
+      <div class="col-xl-4"><div class="demo-box color-1">🎵 Box 11</div></div>
+      <div class="col-xl-4"><div class="demo-box color-2"><i class="bi bi-emoji-laughing-fill"></i> Box 12</div></div>
+    </div>
+
+  </div>
+
+</body>
+</html>
